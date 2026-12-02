@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15284B">
+<title>Mis Acreditaciones se mudó</title>
+<meta http-equiv="refresh" content="4; url=https://straconconstancia.github.io/acreditaciones-constancia/">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#F2F4F8;color:#1d2433;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}
+.c{background:#fff;border-radius:14px;max-width:420px;width:100%;padding:28px 24px;text-align:center;border-top:6px solid #E3262F;box-shadow:0 4px 18px rgba(21,40,75,.12)}
+h1{color:#15284B;font-size:22px;margin:0 0 10px}p{font-size:16px;line-height:1.45;margin:0 0 20px;color:#4a5266}
+a{display:inline-block;background:#15284B;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:10px;font-size:16px}
+small{display:block;margin-top:16px;color:#8a93a3;font-size:13px}
+</style></head><body>
+<div class="c"><h1>Mis Acreditaciones se mudó</h1>
+<p>Esta dirección ya no se actualiza. Usa la app nueva: ahí están tus acreditaciones al día.</p>
+<a href="https://straconconstancia.github.io/acreditaciones-constancia/">Abrir la app nueva</a>
+<small>Te llevamos automáticamente en unos segundos. Si la tenías instalada, instala la nueva desde ese enlace.</small></div>
+<script>
+// Borra la versión anterior guardada en el celular
+if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+if (window.caches) caches.keys().then(function (ks) { ks.forEach(function (k) { caches.delete(k); }); });
+</script>
+</body></html>
